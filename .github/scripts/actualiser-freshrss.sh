@@ -42,7 +42,7 @@ while :; do
   sleep "$pause"
 done
 
-# 2. Demander à FreshRSS d'actualiser ce flux précis (fonctionne même si le flux est « muet »).
+# 2. Demander à FreshRSS d'actualiser ce flux précis (fonctionne même si le flux est « désactivé »).
 code="$(curl -sS -o /dev/null -w '%{http_code}' --max-time 120 --get \
   --data-urlencode 'c=feed' --data-urlencode 'a=actualize' \
   --data-urlencode "id=$FRESHRSS_FEED_ID" \

@@ -1,5 +1,5 @@
 # Après chaque publication GitHub Pages de veille.xml, demande à FreshRSS
-# d'actualiser le flux Veille aéro (réglé sur « muet » dans FreshRSS, donc
+# d'actualiser le flux Veille aéro (case « désactivé » cochée dans FreshRSS, donc
 # jamais actualisé tout seul).
 name: Actualiser FreshRSS
 

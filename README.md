@@ -8,7 +8,7 @@ Le fichier `veille.xml` est mis à jour chaque matin par une tâche planifiée.
 
 ## Actualisation dans FreshRSS
 
-Dans FreshRSS, ce flux est réglé sur « muet » : il n'est jamais actualisé
+Dans FreshRSS, ce flux est « désactivé » (case à côté de « Ne pas automatiquement rafraîchir plus souvent que », section Informations) : il n'est jamais actualisé
 automatiquement. À chaque publication GitHub Pages, la GitHub Action
 `Actualiser FreshRSS` attend que la nouvelle version de `veille.xml` soit en
 ligne, puis demande à FreshRSS d'actualiser ce seul flux.
