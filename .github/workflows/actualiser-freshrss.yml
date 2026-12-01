@@ -1,0 +1,38 @@
+# Après chaque publication GitHub Pages de veille.xml, demande à FreshRSS
+# d'actualiser le flux Veille aéro (case « désactivé » cochée dans FreshRSS, donc
+# jamais actualisé tout seul).
+name: Actualiser FreshRSS
+
+on:
+  page_build:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: actualiser-freshrss
+  cancel-in-progress: true
+
+jobs:
+  actualiser:
+    if: github.event_name == 'workflow_dispatch' || github.event.build.status == 'built'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.build.commit || github.sha }}
+
+      - name: Tests du script
+        run: tests/test-actualiser.sh
+
+      - name: Actualiser le flux dans FreshRSS
+        env:
+          FRESHRSS_URL: ${{ secrets.FRESHRSS_URL }}
+          FRESHRSS_USER: ${{ secrets.FRESHRSS_USER }}
+          FRESHRSS_TOKEN: ${{ secrets.FRESHRSS_TOKEN }}
+          FRESHRSS_FEED_ID: ${{ secrets.FRESHRSS_FEED_ID }}
+          FLUX_PUBLIC: https://rochech.github.io/veille-aero/veille.xml
+          FLUX_LOCAL: veille.xml
+        run: .github/scripts/actualiser-freshrss.sh
