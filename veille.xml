@@ -5,8 +5,32 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 06:48:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:45:00 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 5 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-05</link>
+      <guid isPermaLink="false">veille-aero-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 06:45:00 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 5 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Une cyberattaque contre le prestataire Deployteq a perturbé les e-mails de Transavia et de Schiphol ; les cartes d'embarquement par mail sont rétablies depuis le 4 décembre, sans impact sur les vols. La FAA impose le remplacement de manettes de gaz défectueuses sur l'A220.</p>
+<h3>Transavia</h3>
+<ul><li>La plateforme marketing Deployteq, mise hors ligne le 1er décembre après une cyberattaque, empêchait Transavia d'envoyer cartes d'embarquement et notifications ; Schiphol était aussi touché. On ignore encore si des données clients ont été consultées. <a href="https://www.reisbizz.nl/nieuws/cyberaanval-treft-transavia-en-schiphol-e-mails-en-meldingen-verstoord/">Cyberaanval treft Transavia en Schiphol (Reisbizz, 03/12)</a></li>
+<li>Le 4 décembre, Transavia a rétabli confirmations, e-mails d'enregistrement et cartes d'embarquement ; les messages liés à l'assistance spéciale, aux animaux et aux mineurs non accompagnés restent retardés, et Deployteq était encore hors ligne en fin de journée. <a href="https://www.suped.com/blog/transavia-restores-key-travel-emails-after-deployteq-cyberattack">Transavia restores key travel emails after Deployteq cyberattack (Suped, 04/12)</a></li></ul>
+<h3>Air France / Air France-KLM</h3>
+<p>Rien de notable depuis l'annonce du nom Aravel Group.</p>
+<h3>Boeing 737 NG</h3>
+<ul><li>Uganda Airlines exploite en ACMI un 737-800 de 174 sièges de la lituanienne KlasJet (groupe Avia Solutions) du 15 novembre 2026 au 8 mars 2027, une première collaboration entre les deux compagnies. <a href="https://www.ugstandard.com/uganda-airlines-leases-boeing-737-800-from-lithuanias-klasjet/">Uganda Airlines leases Boeing 737-800 from Lithuania's KlasJet (UG Standard, 02/12)</a></li></ul>
+<h3>Airbus</h3>
+<ul><li>Après un cas de poussée impossible à réduire sur un moteur d'A220, la FAA reprend la consigne canadienne CF-2026-49 : huit manettes de gaz (TQA) identifiées par numéro de série, dont une pièce interne peut se détacher et bloquer le levier, doivent être remplacées sous 1 100 heures de vol. <a href="https://www.air-journal.fr/2026-12-04-airbus-a220-poussee-impossible-a-reduire-sur-un-moteur-la-faa-exige-le-changement-de-pieces-defectueuses-5280217.html">Airbus A220 : poussée impossible à réduire sur un moteur (Air Journal, 04/12)</a></li>
+<li>Une autre consigne FAA (AD 2026-24-07) interdira à partir du 14 décembre le décollage des A220 dans le brouillard givrant quand la visibilité tombe sous 150 m. <a href="https://www.air-journal.fr/2026-12-04-airbus-a220-poussee-impossible-a-reduire-sur-un-moteur-la-faa-exige-le-changement-de-pieces-defectueuses-5280217.html">Air Journal, 04/12</a></li></ul>
+<h3>Autres actualités du secteur</h3>
+<p>Rien de notable de nouveau ; les chiffres officiels de livraisons Airbus de novembre sont attendus lundi 7 décembre.</p>
+<p><strong>Sources :</strong> <a href="https://www.reisbizz.nl/nieuws/cyberaanval-treft-transavia-en-schiphol-e-mails-en-meldingen-verstoord/">Reisbizz</a> · <a href="https://www.suped.com/blog/transavia-restores-key-travel-emails-after-deployteq-cyberattack">Suped</a> · <a href="https://www.ugstandard.com/uganda-airlines-leases-boeing-737-800-from-lithuanias-klasjet/">UG Standard</a> · <a href="https://www.air-journal.fr/2026-12-04-airbus-a220-poussee-impossible-a-reduire-sur-un-moteur-la-faa-exige-le-changement-de-pieces-defectueuses-5280217.html">Air Journal</a></p>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 4 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-04</link>
