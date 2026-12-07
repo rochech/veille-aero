@@ -5,8 +5,44 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 06:42:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:47:24 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 7 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-07</link>
+      <guid isPermaLink="false">veille-aero-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:47:24 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 7 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Un Boeing 777 d'Air France Paris–Lima s'est dérouté vers Nantes dimanche pour une odeur de brûlé. KLM prolonge jusqu'au 10 janvier la suspension de ses vols vers Riyad et Dammam. Les chiffres officiels de livraisons Airbus de novembre sont attendus aujourd'hui.</p>
+<h3>Transavia</h3>
+<p>Rien de notable.</p>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Le 6 décembre, le vol AF500 Paris-CDG–Lima (Boeing 777-200ER) a affiché le code d'urgence 7700 environ 50 minutes après le décollage, après le signalement d'une odeur de brûlé, et s'est posé sans difficulté à Nantes-Atlantique ; l'origine reste inconnue. <a href="https://ulysse.com/news/50-minutes-apres-avoir-quitte-paris-ce-boeing-777-dair-france-emet-un-code-durgence-les-passagers-natteindront-pas-leur-destination-prevue">AF500 dérouté vers Nantes (Ulysse, 06/12)</a></li>
+<li>KLM prolonge la suspension de ses vols vers Riyad et Dammam jusqu'au 10 janvier 2027, sur fond de tensions sécuritaires dans la région. <a href="https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799">KLM Extends Saudi Suspensions (Avi-Go, 05/12)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>La compagnie bolivienne BoA, confrontée à des retards en série, loue en ACMI auprès de la croate ETF Airways deux 737-800 de 189 sièges (le premier vole depuis le 2 décembre, le second est attendu le 7), de décembre à février 2027. <a href="https://latintimes.com/bolivias-state-airline-leases-three-jets-ease-holiday-flight-chaos-602224">Bolivia's BoA is leasing three aircraft (Latin Times, 04/12)</a></li>
+</ul>
+<h3>Airbus</h3>
+<p>Rien de notable de nouveau : les estimations pour novembre vont de 83 à 90 livraisons (environ 704 à 715 sur l'année), soit 155 à 166 avions à livrer en décembre pour atteindre 870 ; les chiffres officiels sont attendus aujourd'hui.</p>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Etihad annule ses vols Abu Dhabi–Riyad et Abu Dhabi–Dammam jusqu'au 21 décembre ; les Houthis ont déclaré l'espace aérien saoudien dangereux le 5 décembre et l'EASA maintient ses alertes de zone de conflit jusqu'au 31 janvier 2027. <a href="https://uecn.org/airlines-adjust-saudi-arabia-flight-schedules-amid-operational-restrictions/">Airlines adjust Saudi Arabia flight schedules (UECN, 06/12)</a></li>
+</ul>
+<h3>Sources :</h3>
+<ul>
+<li><a href="https://ulysse.com/news/50-minutes-apres-avoir-quitte-paris-ce-boeing-777-dair-france-emet-un-code-durgence-les-passagers-natteindront-pas-leur-destination-prevue">Ulysse</a></li>
+<li><a href="https://avi-go.com/news/articles/499989a5039b3512b5afcef187de9799">Avi-Go</a></li>
+<li><a href="https://latintimes.com/bolivias-state-airline-leases-three-jets-ease-holiday-flight-chaos-602224">Latin Times</a></li>
+<li><a href="https://fr.investing.com/news/company-news/les-livraisons-dairbus-en-novembre-rapprochent-lobjectif-annuel-93CH-3719284">Investing.com</a></li>
+<li><a href="https://uecn.org/airlines-adjust-saudi-arabia-flight-schedules-amid-operational-restrictions/">UECN</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 6 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-06</link>
