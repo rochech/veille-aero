@@ -5,8 +5,48 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:42:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:41:55 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 11 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-11</link>
+      <guid isPermaLink="false">veille-aero-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 06:41:55 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 11 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Le préavis de grève de Noël (17-26 décembre) chez Air France et Transavia vise une mesure fiscale du budget 2027 sur les indemnités de fin de carrière des navigants. La FAA propose de nouveau d'imposer le remplacement de verrous de portes de toilettes sur les 737, NG compris. Airbus doit livrer un record de 161 avions en décembre pour tenir son objectif de 870.</p>
+<h3>Transavia</h3>
+<ul>
+<li>Pilotes et PNC de Transavia figurent bien dans le préavis commun du 17 au 26 décembre ; aucune estimation d'annulations n'a encore été publiée, une source proche du dossier jugeant « trop tôt » pour évaluer l'impact. <a href="https://www.boursorama.com/bourse/actualites/air-france-klm-sous-la-menace-d-une-greve-a-noel-3b8d40eca29bb03a826bee8f888ca736">Air France-KLM sous la menace d'une grève à Noël (Zonebourse via Boursorama, 10/12)</a></li>
+</ul>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Le motif du préavis porté par UNAC, SNPL, SPAF et UNSA PNC/SNPNC-FO se précise : les syndicats contestent le projet de loi de finances 2027, qui remplacerait l'exonération fiscale des indemnités de départ par un plafond unique de 48 060 euros, sans tenir compte des contraintes (aptitude médicale, limites d'âge) qui obligent les navigants à cesser tôt. Aucune négociation ni réaction de la direction n'est rapportée ; le mouvement pourrait s'étendre à d'autres compagnies comme easyJet. <a href="https://www.boursorama.com/bourse/actualites/air-france-klm-sous-la-menace-d-une-greve-a-noel-3b8d40eca29bb03a826bee8f888ca736">Air France-KLM sous la menace d'une grève à Noël (Zonebourse via Boursorama, 10/12)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>La FAA publie un projet de consigne révisé (SNPRM) sur les verrous de portes pliantes de toilettes susceptibles de bloquer un occupant à l'intérieur ; il couvre les 737-700, -800, -900 et -900ER (ainsi que les MAX) et prévoit un remplacement sous 4 mois, avec commentaires jusqu'au 25 janvier 2027. <a href="https://www.federalregister.gov/documents/2026/12/09/2026-24917/airworthiness-directives-the-boeing-company-airplanes">Airworthiness Directives; The Boeing Company Airplanes (Federal Register, 09/12)</a></li>
+<li>Jin Air a retiré du service le commandant et le copilote d'un 737-800 (HL8225, vol Taipei–Busan du 5 décembre) après une altercation présumée dans le cockpit pendant l'approche, l'avion étant passé en attente avant d'atterrir normalement ; une enquête interne est en cours. <a href="https://airlive.net/incident/2026/12/09/this-boeing-737-from-taipei-was-circling-because-of-a-fight-between-pilots-in-the-cockpit-before-landing/">Boeing 737 from Taipei circling because of a fight between pilots (AirLive, 09/12)</a></li>
+</ul>
+<h3>Airbus</h3>
+<ul>
+<li>Airbus a enregistré 21 commandes nettes en novembre (23 brutes, 2 annulations) et livré 88 avions, soit 709 sur onze mois ; pour atteindre 870 livraisons en 2026, il lui faut 161 avions en décembre, bien au-delà du record mensuel de 138 (décembre 2019), les moteurs Pratt &amp; Whitney restant le principal frein. <a href="https://www.ch-aviation.com/news/174989-airbus-records-21-net-new-orders-in-november-2026">Airbus records 21 net new orders in November 2026 (ch-aviation, 10/12)</a> · <a href="https://simpleflying.com/airbus-december-sprint-870-deliveries-161-aircraft-31-days/">Airbus faces record December sprint (Simple Flying, 08/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>La grève ADP (CGT et FO) reste annoncée du 17 au 20 décembre à Roissy et Orly, en parallèle du mouvement des navigants. <a href="https://www.boursorama.com/bourse/actualites/air-france-klm-sous-la-menace-d-une-greve-a-noel-3b8d40eca29bb03a826bee8f888ca736">Zonebourse via Boursorama, 10/12</a></li>
+</ul>
+<h3>Sources :</h3>
+<ul>
+<li><a href="https://www.boursorama.com/bourse/actualites/air-france-klm-sous-la-menace-d-une-greve-a-noel-3b8d40eca29bb03a826bee8f888ca736">Zonebourse via Boursorama</a></li>
+<li><a href="https://www.federalregister.gov/documents/2026/12/09/2026-24917/airworthiness-directives-the-boeing-company-airplanes">Federal Register</a></li>
+<li><a href="https://airlive.net/incident/2026/12/09/this-boeing-737-from-taipei-was-circling-because-of-a-fight-between-pilots-in-the-cockpit-before-landing/">AirLive</a></li>
+<li><a href="https://www.ch-aviation.com/news/174989-airbus-records-21-net-new-orders-in-november-2026">ch-aviation</a></li>
+<li><a href="https://simpleflying.com/airbus-december-sprint-870-deliveries-161-aircraft-31-days/">Simple Flying</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 10 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-10</link>
