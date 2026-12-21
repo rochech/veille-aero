@@ -5,8 +5,45 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:42:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:42:54 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 21 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-21</link>
+      <guid isPermaLink="false">veille-aero-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:42:54 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 21 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Week-end calme. Le syndicat de pilotes SPAF demande des garanties pour les pilotes touchés par la sortie des A320 d'Air France et des 737 de Transavia (info du 18/12, non traitée jusqu'ici). Un A321neo de Delta a été dérouté samedi après une survitesse en forte turbulence.</p>
+<h3>Transavia</h3>
+<ul>
+<li>Rien de notable depuis 48 h (voir l'item Air France sur les revendications des pilotes liées au remplacement des 737 de Transavia par des A320neo).</li>
+</ul>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Rattrapage du 18 décembre : le SPAF a présenté ses revendications pour la sortie des A320 d'Air France (remplacés par des A220) et des Boeing 737 de Transavia (remplacés par des A320neo). Il réclame un plancher mensuel de 120 primes de vol pour les pilotes restés sur les flottes retirées, 18 mois de maintien de salaire pour ceux qui passent volontairement sur une flotte moins rémunérée, et un accord-cadre pour les futurs retraits. <a href="https://www.tradingsat.com/air-france-klm-FR001400J770/actualites/air-france-klm-air-france-klm-le-syndicat-des-pilotes-reclame-des-garanties-1175961.html">Air France-KLM : le syndicat des pilotes réclame des garanties (Zonebourse via BFM Bourse, 18/12)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Airbus</h3>
+<ul>
+<li>Samedi 19 décembre, l'A321neo N527DE de Delta (vol DL1908 New York-JFK–Saint-Domingue) s'est dérouté vers Raleigh-Durham après des variations de vitesse d'environ 30 nœuds et une survitesse à 31 000 pieds en forte turbulence au large de la Caroline du Nord. Aucun blessé ni dommage apparent signalé ; un A320 de JetBlue a connu une brève survitesse dans le même secteur ce soir-là. <a href="https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic">Delta A321neo diverts after overspeed in severe turbulence (Simple Flying, 20/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Neige et verglas ont fermé les pistes de Seattle-Tacoma dimanche 20 décembre : la FAA a imposé un arrêt des vols à destination de l'aéroport, avec plus de 400 annulations en soirée selon FlightAware. <a href="https://deeparrival.com/news/sea-airport-snow-ground-stop-december-20-2026">SEA Airport ground stop halts Seattle flights (Deep Arrival, 21/12)</a></li>
+</ul>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://www.tradingsat.com/air-france-klm-FR001400J770/actualites/air-france-klm-air-france-klm-le-syndicat-des-pilotes-reclame-des-garanties-1175961.html">BFM Bourse / Zonebourse, 18/12/2026 (revendications du SPAF)</a></li>
+<li><a href="https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic">Simple Flying, 20/12/2026 (Delta A321neo dérouté)</a></li>
+<li><a href="https://deeparrival.com/news/sea-airport-snow-ground-stop-december-20-2026">Deep Arrival, 21/12/2026 (Seattle-Tacoma)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 20 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-20</link>
@@ -926,40 +963,6 @@
 <li>Rien de notable sur 48 h.</li>
 </ul>
 <p><strong>Sources :</strong> <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/klm-wordt-kleiner-en-duurder-transavia-juist-groter-in-frankrijk-en-goedkoper">Luchtvaartnieuws, KLM/Transavia</a> · <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/uitfasering-boeing-737-bij-transavia-in-volle-gang-toestel-al-na-drie-jaar-weg">Luchtvaartnieuws, retrait 737</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 21 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-21</link>
-      <guid isPermaLink="false">veille-aero-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 09:59:00 +0000</pubDate>
-      <description><![CDATA[
-<p><strong>À retenir aujourd'hui</strong></p>
-<p>La FAA impose des tests répétitifs sur environ 300 Boeing 737 NG américains. Airbus doit livrer 249 avions en deux mois pour tenir ses 870 de l'année. KLM rattache l'essentiel de sa maintenance à Air France-KLM.</p>
-<h3>Transavia</h3>
-<ul>
-<li>Rien de notable.</li>
-</ul>
-<h3>Air France / Air France-KLM</h3>
-<ul>
-<li>KLM réorganise sa division maintenance : deux de ses trois composantes passeront sous la direction d'Air France-KLM, donc pilotées depuis Paris, le conseil d'entreprise devant encore se prononcer. Le syndicat NVLT craint un éloignement mais salue une meilleure coordination des achats. <a href="https://luchtvaartnieuws.nl/nieuws/categorie/18/technologie/nvlt-bezorgd-over-gevolgen-herstructurering-air-france-klm-lijntjes-worden-langer">NVLT bezorgd over gevolgen herstructurering Air France-KLM</a></li>
-<li>Le premier A350 de KLM a assuré son vol commercial inaugural Amsterdam–Toronto, selon un récapitulatif du 20 novembre. <a href="https://flyinginireland.com/2026/11/daily-aviation-brief-20-11-2026/">Daily Aviation Brief 20/11/2026</a></li>
-</ul>
-<h3>Boeing 737 NG</h3>
-<ul>
-<li>Consigne FAA AD 2026-23-04 : tests répétitifs des ailerons (système de commandes de vol numérique) sur environ 300 737-600/-700/-800/-900 américains. Des données de spoilers défaillantes pourraient empêcher la déconnexion de l'autothrottle en cas de forte dissymétrie de poussée. Publication le 20 novembre, application 15 jours plus tard. <a href="https://www.airdatanews.com/faa-orders-repeated-boeing-737-ng-checks-over-autothrottle-safety-concern/">FAA orders repeated Boeing 737NG checks</a></li>
-</ul>
-<h3>Airbus</h3>
-<ul>
-<li>À fin octobre, 621 livraisons : il en faut 249 en novembre-décembre pour atteindre environ 870. Lars Wagner vise des livraisons lissées par trimestre en 2027, puis par mois en 2028. <a href="https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/airbus-maps-monthly-delivery-cadence-for-2028-while-buyback-and-iris-deal-advance/70540223">Airbus Maps Monthly Delivery Cadence</a></li>
-<li>Les versions allongées des A220 et A350 sont attendues vers 2033, avec des décisions de lancement à prendre d'ici environ douze mois. <a href="https://www.journal-aviation.com/actualites-industrie-aeronautique/avions-commerciaux/la-fenetre-de-lancements-des-airbus-a220-et-a350-allonges-se-precise-20261120.html">La fenêtre de lancement des A220 et A350 allongés se précise</a></li>
-</ul>
-<h3>Autres actualités du secteur</h3>
-<ul>
-<li>Lufthansa : environ 1 000 postes menacés dans ses hubs de Francfort et Munich. <a href="https://www.air-journal.fr/">Air Journal</a></li>
-<li>Airbus et MTU maintiennent leur coentreprise de piles à combustible à hydrogène pour début 2027 (Airbus majoritaire, autorisations réglementaires attendues). <a href="https://ad-hoc-news.de/boerse/news/corporate-news/mtu-aktie-airbus-joint-venture-bleibt-fuer-2027-geplant/70541715">MTU-Aktie: Airbus-Joint-Venture bleibt für 2027 geplant</a></li>
-<li>airBaltic aurait de la trésorerie pour un mois seulement si elle n'obtient pas les fonds restants. <a href="https://www.flightglobal.com/">FlightGlobal</a></li>
-</ul>
 ]]></description>
     </item>
   </channel>
