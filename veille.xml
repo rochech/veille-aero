@@ -5,8 +5,49 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:42:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:45:25 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 22 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-22</link>
+      <guid isPermaLink="false">veille-aero-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:45:25 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 22 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Journée calme sur les sujets prioritaires. Côté Airbus, VietJet a reçu son premier A330neo (sur 40 commandés) et Air India met son premier A350-1000 sur Delhi–Londres pour les fêtes. Chez Boeing, le 777-9 recule encore : Emirates et Lufthansa le sortent de leurs programmes 2027.</p>
+<h3>Transavia</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Rien de notable depuis 48 h (le préavis de grève de Noël des pilotes et PNC, levé le 12 décembre, a déjà été traité).</li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Airbus</h3>
+<ul>
+<li>VietJet a pris livraison à Toulouse le 18 décembre de son premier A330-900 (VN-A821), arrivé ce week-end à Hô Chi Minh-Ville. C'est le premier des 40 commandés en mai 2025 ; il offre 389 sièges dont 59 en classe affaires et fait partie d'une vague de 14 livraisons (2 A330-900, 6 A321neo, 6 737-8). <a href="https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html">VietJet reçoit son 1er Airbus A330neo (Journal de l'Aviation, 21/12)</a></li>
+<li>Air India exploite son premier A350-1000 (VT-JRP, 358 sièges) sur Delhi–Londres-Heathrow (AI161/162) du 20 au 31 décembre, après un premier vol commercial le 17 décembre sur Delhi–Mumbai. La compagnie a commandé 25 A350-1000. <a href="https://www.air-journal.fr/2026-12-21-air-india-envoie-son-nouvel-airbus-a350-1000-a-londres-heathrow-pour-les-fetes-de-fin-dannee-5285028.html">Air India envoie son nouvel A350-1000 à Heathrow (Air Journal, 21/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>777-9 : un premier correctif du GE9X (problème de durabilité d'un joint) a échoué aux essais de validation. Emirates a retiré l'avion de son programme 2027 et Lufthansa ne le prévoit pas pour l'été 2027 ; la FAA ne certifiera pas l'appareil avant la résolution du problème moteur. <a href="https://www.air-journal.fr/2026-12-21-777-9-apres-un-nouveau-revers-du-ge9x-emirates-et-lufthansa-planifient-2027-sans-le-gros-porteur-de-boeing-5285047.html">777-9 : après un nouveau revers du GE9X (Air Journal, 21/12)</a></li>
+<li>Air India accuse, dans une plainte déposée le 20 décembre auprès de la police de Delhi, des employés d'avoir volé et revendu des pièces critiques pour la sécurité, pour une perte estimée à 271 000 dollars. <a href="https://www.air-journal.fr/2026-12-21-air-india-denonce-un-reseau-interne-de-vols-de-pieces-davions-revendues-au-moyen-orient-et-en-asie-5285051.html">Air India dénonce un réseau interne de vols de pièces (Air Journal, 21/12)</a></li>
+</ul>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/vietjet-recoit-son-1er-airbus-a330neo-20261221.html">Journal de l'Aviation, 21/12/2026 (VietJet A330neo)</a></li>
+<li><a href="https://www.air-journal.fr/2026-12-21-air-india-envoie-son-nouvel-airbus-a350-1000-a-londres-heathrow-pour-les-fetes-de-fin-dannee-5285028.html">Air Journal, 21/12/2026 (Air India A350-1000)</a></li>
+<li><a href="https://www.air-journal.fr/2026-12-21-777-9-apres-un-nouveau-revers-du-ge9x-emirates-et-lufthansa-planifient-2027-sans-le-gros-porteur-de-boeing-5285047.html">Air Journal, 21/12/2026 (777-9 / GE9X)</a></li>
+<li><a href="https://www.air-journal.fr/2026-12-21-air-india-denonce-un-reseau-interne-de-vols-de-pieces-davions-revendues-au-moyen-orient-et-en-asie-5285051.html">Air Journal, 21/12/2026 (Air India, vols de pièces)</a></li>
+<li><a href="https://www.aerotime.aero/articles/air-india-alleges-in-police-report-staff-stole-safety-critical-part">AeroTime, 21/12/2026 (Air India, Reuters)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 21 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-21</link>
@@ -932,37 +973,6 @@
 <li>Belgique : skeyes interrompt le contrôle aérien de 7 h à 21 h ce lundi 23 novembre (grève nationale) ; la majorité des vols à Bruxelles est annulée, Charleroi, Liège, Anvers et Ostende sont aussi touchés. <a href="https://aerocorner.com/news/brussels-airport-national-strike-november-23-flights-cancelled/">AeroCorner, 21/11</a></li>
 </ul>
 <p><strong>Sources :</strong> <a href="https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/airbus-braces-for-macron-s-350-million-research-boost-as-buyback-and-order-momentum-build/70545408">Ad-hoc-news, Macron à Toulouse</a> · <a href="https://aerocorner.com/news/brussels-airport-national-strike-november-23-flights-cancelled/">AeroCorner, grève skeyes</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 22 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-22</link>
-      <guid isPermaLink="false">veille-aero-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 06:43:04 +0000</pubDate>
-      <description><![CDATA[
-<p><strong>À retenir aujourd'hui</strong></p>
-<p>KLM remplace 20 A320neo par des Embraer E195-E2 ; une partie des Airbus ira à Transavia à partir de 2027. Transavia Pays-Bas poursuit le retrait de ses 737-800.</p>
-<h3>Transavia</h3>
-<ul>
-<li>Transavia récupérera des A320neo initialement destinés à KLM à partir de 2027 (neuf pour la France, deux pour les Pays-Bas). Les deux filiales sont passées de 139 à 151 avions en un an, surtout en France, mais affichent un résultat opérationnel de -42 millions sur neuf mois. <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/klm-wordt-kleiner-en-duurder-transavia-juist-groter-in-frankrijk-en-goedkoper">Luchtvaartnieuws (20/11)</a></li>
-</ul>
-<h3>Air France / Air France-KLM</h3>
-<ul>
-<li>KLM convertit une commande de 20 A320neo (jusqu'à 180 sièges) en 20 Embraer E195-E2 (jusqu'à 136 sièges) ; les Airbus restent dans le groupe et sont réaffectés à Transavia. <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/klm-wordt-kleiner-en-duurder-transavia-juist-groter-in-frankrijk-en-goedkoper">Luchtvaartnieuws (20/11)</a></li>
-</ul>
-<h3>Boeing 737 NG</h3>
-<ul>
-<li>Transavia Pays-Bas a retiré le 737-800 PH-HZG (vol Schiphol–Bucarest, 18 novembre), quatrième départ de l'année après PH-HZL, PH-HBK et PH-HZO. Selon la compagnie, les appareils sont rendus aux loueurs, replacés chez d'autres exploitants ou démontés pour pièces ; elle compte désormais 20 A321neo. <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/uitfasering-boeing-737-bij-transavia-in-volle-gang-toestel-al-na-drie-jaar-weg">Luchtvaartnieuws (18/11)</a></li>
-</ul>
-<h3>Airbus</h3>
-<ul>
-<li>Rien de notable en dehors de la réaffectation des A320neo de KLM (voir ci-dessus).</li>
-</ul>
-<h3>Autres actualités du secteur</h3>
-<ul>
-<li>Rien de notable sur 48 h.</li>
-</ul>
-<p><strong>Sources :</strong> <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/klm-wordt-kleiner-en-duurder-transavia-juist-groter-in-frankrijk-en-goedkoper">Luchtvaartnieuws, KLM/Transavia</a> · <a href="https://www.luchtvaartnieuws.nl/nieuws/categorie/2/airlines/uitfasering-boeing-737-bij-transavia-in-volle-gang-toestel-al-na-drie-jaar-weg">Luchtvaartnieuws, retrait 737</a></p>
 ]]></description>
     </item>
   </channel>
