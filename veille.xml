@@ -5,8 +5,45 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:45:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:41:56 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 23 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-23</link>
+      <guid isPermaLink="false">veille-aero-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 06:41:56 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 23 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Sprint de fin d'année chez Airbus : 71 livraisons en décembre au 21, il en faut encore environ 90 pour tenir l'objectif de 870 avions en 2026. Air France perd une rotation ou deux par jour aux Antilles-Guyane jusqu'au 24 décembre, un A320 régional étant immobilisé.</p>
+<h3>Transavia</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Un A320 de la flotte régionale Caraïbes d'Air France est cloué au sol après un problème technique : une à deux rotations quotidiennes sont annulées entre Guadeloupe, Martinique et Guyane du 22 au 24 décembre, les autres lignes régionales sont maintenues avec des horaires décalés. La compagnie espère un retour à la normale le 25 et envisage de faire venir un avion de Paris. <a href="https://rci.fm/deuxiles/infos/Informations-pratiques/Air-France-le-programme-des-vols-perturbe-sur-le-reseau-regional">Air France : programme perturbé sur le réseau régional (RCI, 22/12)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Airbus</h3>
+<ul>
+<li>Selon des données Cirium relayées par Bloomberg, Airbus avait livré 71 avions en décembre au 21, et doit en livrer encore environ 90 en dix jours pour atteindre son objectif d'environ 870 livraisons en 2026 ; le record mensuel est de 138 (décembre 2019). Fin novembre, le cumul annuel était de 709 appareils. <a href="https://qz.com/airbus-90-planes-10-days-2026-delivery-target-122226">Airbus needs about 90 planes in 10 days (Quartz, 22/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://rci.fm/deuxiles/infos/Informations-pratiques/Air-France-le-programme-des-vols-perturbe-sur-le-reseau-regional">RCI, 22/12/2026 (Air France, réseau régional Caraïbes)</a></li>
+<li><a href="https://qz.com/airbus-90-planes-10-days-2026-delivery-target-122226">Quartz, 22/12/2026 (Airbus, livraisons de décembre)</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-22/airbus-faces-90-plane-slog-to-meet-target-for-jet-deliveries">Bloomberg, 22/12/2026 (Airbus, livraisons)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 22 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-22</link>
@@ -949,30 +986,6 @@
 <li>Confirmé : Emmanuel Macron a annoncé 350 M€ « sanctuarisés » pour la recherche et l'innovation aéronautique civile via le CORAC, ainsi que des zones industrielles « à haut potentiel » aux démarches simplifiées pour les nouvelles usines. <a href="https://www.euronews.com/2026/11/23/macron-pledges-350-million-to-boost-frances-aeronautics-research-and-industry">Euronews, 23/11</a></li>
 </ul>
 <p><strong>Sources :</strong> <a href="https://www.euronews.com/2026/11/23/macron-pledges-350-million-to-boost-frances-aeronautics-research-and-industry">Euronews, Macron chez Airbus à Toulouse</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 23 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-23</link>
-      <guid isPermaLink="false">veille-aero-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 06:43:20 +0000</pubDate>
-      <description><![CDATA[
-<p><strong>À retenir aujourd'hui</strong></p>
-<p>Journée calme sur les sujets prioritaires. Emmanuel Macron est attendu à Toulouse avec un soutien annoncé de 350 M€ à la recherche aéronautique civile ; grève du contrôle aérien en Belgique ce lundi.</p>
-<h3>Transavia</h3>
-<p>Rien de notable.</p>
-<h3>Air France / Air France-KLM</h3>
-<p>Rien de notable.</p>
-<h3>Boeing 737 NG</h3>
-<p>Rien de notable (la consigne FAA 2026-23-04 sur les tests BITE des ailerons, publiée le 20 novembre, a été traitée dans l'édition du 21).</p>
-<h3>Airbus</h3>
-<p>Rien de notable (l'extension de la consigne EASA A380 à 24 appareils a été traitée dans l'édition du 21).</p>
-<h3>Autres actualités du secteur</h3>
-<ul>
-<li>Emmanuel Macron se rend à Toulouse ce 23 novembre ; selon Le Figaro, il doit y annoncer 350 M€ de soutien public à la recherche aéronautique civile pour 2026, via le programme du CORAC. Chiffre encore à confirmer par une source officielle. <a href="https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/airbus-braces-for-macron-s-350-million-research-boost-as-buyback-and-order-momentum-build/70545408">Ad-hoc-news, 23/11</a></li>
-<li>Belgique : skeyes interrompt le contrôle aérien de 7 h à 21 h ce lundi 23 novembre (grève nationale) ; la majorité des vols à Bruxelles est annulée, Charleroi, Liège, Anvers et Ostende sont aussi touchés. <a href="https://aerocorner.com/news/brussels-airport-national-strike-november-23-flights-cancelled/">AeroCorner, 21/11</a></li>
-</ul>
-<p><strong>Sources :</strong> <a href="https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/airbus-braces-for-macron-s-350-million-research-boost-as-buyback-and-order-momentum-build/70545408">Ad-hoc-news, Macron à Toulouse</a> · <a href="https://aerocorner.com/news/brussels-airport-national-strike-november-23-flights-cancelled/">AeroCorner, grève skeyes</a></p>
 ]]></description>
     </item>
   </channel>
