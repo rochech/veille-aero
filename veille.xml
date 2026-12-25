@@ -5,8 +5,47 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 06:42:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:47:09 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 25 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-25</link>
+      <guid isPermaLink="false">veille-aero-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 06:47:09 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 25 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Air France prévoit un retour à la normale aux Antilles-Guyane à partir du 25 décembre, après trois jours de vols régionaux supprimés. Une panne du système EES a retardé une dizaine de départs Air France à Roissy le 23 décembre. Aircalin confirme l'arrivée de son premier A350 en avril 2027.</p>
+<h3>Transavia</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Air France / Air France-KLM</h3>
+<ul>
+<li>Aux Antilles-Guyane, il ne reste qu'un des deux A320 basés à Pointe-à-Pitre. Une à deux rotations par jour ont donc été annulées du 22 au 24 décembre, surtout vers Cayenne. Air France envisage de faire venir un avion de Paris et annonce un programme normal dès le 25 décembre. Elle dit avoir trouvé une solution de réacheminement pour chaque passager concerné, Air Caraïbes comprise. <a href="https://www.air-journal.fr/2026-12-24-air-france-aux-antilles-guyane-un-a320-en-panne-des-vols-supprimes-du-22-au-24-decembre-et-des-voyageurs-en-colere-5285171.html">Air France aux Antilles-Guyane : un A320 en panne (Air Journal, 24/12)</a></li>
+<li>Le 23 décembre, le système européen d'entrée/sortie (EES) est tombé en panne de 6 h 50 à 8 h 35. Air France a retenu une dizaine de départs du matin à Roissy, où l'attente au contrôle des passeports a atteint environ 90 minutes. <a href="https://www.airhelp.com/en/flight-disruptions/air-france-paris-border-control-outage-flight-delays-24122026/">Air France delays flights after Paris border IT outage (AirHelp, 24/12)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>Rien de notable depuis 48 h.</li>
+</ul>
+<h3>Airbus</h3>
+<ul>
+<li>Aircalin a souffert en 2026 de la flambée du kérosène et de pannes de moteurs sur ses A330neo. La compagnie compte sur son premier A350-900, mis en ligne le 3 avril 2027 sur Nouméa-Bangkok-Paris. La ligne passera alors de trois à deux vols par semaine. <a href="https://www.air-journal.fr/en/2026-12-24-kerosene-service-disruptions-government-support-aircalin-takes-stock-and-is-banking-on-the-a350-for-2027-5285161.html">Aircalin takes stock and is banking on the A350 for 2027 (Air Journal, 24/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Aux États-Unis, une tempête hivernale touche la période de fêtes la plus chargée depuis 20 ans. Un record d'environ 50 000 vols était programmé le 23 décembre, et les grandes compagnies ont assoupli leurs conditions de modification. <a href="https://www.air-journal.fr/2026-12-24-noel-aux-etats-unis-la-tempete-secoue-le-ciel-americain-record-de-trafic-et-vols-annules-en-cascade-5285153.html">Noël aux États-Unis : la tempête secoue le ciel américain (Air Journal, 24/12)</a></li>
+</ul>
+<h3>Sources:</h3>
+<ul>
+<li><a href="https://www.air-journal.fr/2026-12-24-air-france-aux-antilles-guyane-un-a320-en-panne-des-vols-supprimes-du-22-au-24-decembre-et-des-voyageurs-en-colere-5285171.html">Air Journal, 24/12/2026 (Air France Antilles-Guyane)</a></li>
+<li><a href="https://www.airhelp.com/en/flight-disruptions/air-france-paris-border-control-outage-flight-delays-24122026/">AirHelp, 24/12/2026 (panne EES à Paris)</a></li>
+<li><a href="https://www.air-journal.fr/en/2026-12-24-kerosene-service-disruptions-government-support-aircalin-takes-stock-and-is-banking-on-the-a350-for-2027-5285161.html">Air Journal, 24/12/2026 (Aircalin A350)</a></li>
+<li><a href="https://www.air-journal.fr/2026-12-24-noel-aux-etats-unis-la-tempete-secoue-le-ciel-americain-record-de-trafic-et-vols-annules-en-cascade-5285153.html">Air Journal, 24/12/2026 (tempête aux États-Unis)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 24 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-24</link>
@@ -976,30 +1015,6 @@
 <li>airBaltic, en Chapitre 11, propose à ses navigants un départ, une rétrogradation ou un détachement chez Air Niugini ; elle prévoit 500 à 700 suppressions de postes et de réduire sa flotte d'A220-300 de 54 à 36 appareils d'ici fin 2026. <a href="https://newsforagent.com/news/2026-11-26/airbaltic-crew-exit-demotion-secondment">airBaltic Offers Pilots and Cabin Crew Exit (NewsForAgent, d'après Reuters)</a></li>
 </ul>
 <p><strong>Sources :</strong> <a href="https://aviationnews.eu/news/2026/11/air-france-klm-to-unveil-new-holding-company-name-on-december-3/">Aviation News</a> · <a href="https://www.aerotime.aero/articles/faa-boeing-737ng-stabilizer-inspections">AeroTime</a> · <a href="https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/airbus-faces-washington-threat-over-china-links-as-buyback-passes-204-million/70555674">ad-hoc-news</a> · <a href="https://www.paddleyourownkanoo.com/2026/11/25/norse-atlantic-suddenly-suspends-operations-amid-reports-staff-have-gone-unpaid/">PYOK</a> · <a href="https://newsforagent.com/news/2026-11-26/airbaltic-crew-exit-demotion-secondment">NewsForAgent</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 25 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-25</link>
-      <guid isPermaLink="false">veille-aero-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 06:42:43 +0000</pubDate>
-      <description><![CDATA[
-<p><strong>À retenir aujourd'hui</strong></p>
-<p>Air France-KLM dévoilera le 3 décembre un nouveau nom pour sa holding, sur fond de prise de contrôle de SAS. Selon Bloomberg, Airbus vendrait ses activités spatiales américaines au fonds Cerberus.</p>
-<h3>Transavia</h3>
-<p>Rien de notable (la marque Transavia serait conservée malgré le changement de nom de la holding, voir ci-dessous).</p>
-<h3>Air France / Air France-KLM</h3>
-<ul>
-<li>D'après La Tribune, relayée par Air Journal, le groupe présentera le 3 décembre un nouveau nom pour sa holding, destiné surtout aux investisseurs ; les marques Air France, KLM et Transavia resteraient inchangées. Le changement accompagne la montée prévue de 19,9 % à 60,5 % dans SAS. <a href="https://www.air-journal.fr/2026-11-24-air-france-klm-prepare-sa-mue-un-nouveau-nom-attendu-le-3-decembre-5279298.html">Air France-KLM prépare sa mue : un nouveau nom attendu le 3 décembre (Air Journal)</a></li>
-</ul>
-<h3>Boeing 737 NG</h3>
-<p>Rien de notable.</p>
-<h3>Airbus</h3>
-<ul>
-<li>Bloomberg rapporte le 24 novembre qu'Airbus va céder son activité spatiale américaine (usine de satellites de Floride) au fonds d'investissement Cerberus ; détails financiers non confirmés ici, l'article étant inaccessible. <a href="https://www.bloomberg.com/news/articles/2026-11-24/airbus-to-sell-us-space-business-to-investment-firm-cerberus">Airbus to Sell US Space Business to Investment Firm Cerberus (Bloomberg)</a></li>
-</ul>
-<h3>Autres actualités du secteur</h3>
-<p>Rien de notable.</p>
 ]]></description>
     </item>
   </channel>
