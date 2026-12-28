@@ -5,8 +5,40 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:47:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:41:44 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 28 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-28</link>
+      <guid isPermaLink="false">veille-aero-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 06:41:44 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 28 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Encore une journée calme sur les sujets suivis. Air Algérie annonce un appel d'offres pour 56 avions début 2027, sa plus grosse commande à ce jour. Au Portugal, des grèves touchent Ryanair et easyJet jusqu'au Nouvel An.</p>
+<h3>Transavia</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Air France / Air France-KLM</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Boeing 737 NG</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Airbus</h3>
+<ul><li>Air Côte d'Ivoire a reçu à Abidjan deux A319 d'occasion âgés de 8 ans (118 sièges), achetés à AFG, pour améliorer la ponctualité de son réseau régional. Un troisième arrive en juin 2027 et portera la flotte à 17 appareils. <a href="https://www.air-journal.fr/2026-12-26-avec-deux-airbus-a319-de-plus-air-cote-divoire-veut-ameliorer-la-ponctualite-de-ses-vols-regionaux-en-afrique-5285245.html">Air Côte d'Ivoire : deux A319 de plus (Air Journal, 26/12)</a></li></ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Air Algérie prévoit environ 9,2 millions de passagers en 2026 (+4,5 %), vise 10 millions en 2027 et lancera début janvier un appel d'offres pour 56 avions livrables jusqu'en 2035, types non précisés. <a href="https://www.air-journal.fr/en/2026-12-27-air-algerie-9-2-million-passengers-in-2026-a-target-of-10-million-and-a-tender-for-56-aircraft-in-2027-5285338.html">Air Algérie : appel d'offres pour 56 avions (Air Journal, 27/12)</a></li>
+<li>Portugal : le personnel au sol de Ryanair (Groundlink) fait grève les 27 et 28 décembre, et les PNC d'easyJet du 30 décembre au 3 janvier ; 175 des 293 vols easyJet sont déjà annulés. <a href="https://www.air-journal.fr/en/2026-12-26-strikes-in-portugal-175-easyjet-flights-already-cancelled-for-new-years-eve-ryanair-affected-from-27-december-5285244.html">Grèves au Portugal (Air Journal, 26/12)</a></li>
+<li>737 MAX : la future compagnie intérieure VietJet Australia a reçu son premier 737 MAX 8 le 24 décembre à Brisbane ; elle attend encore son certificat CASA et vise un lancement au premier semestre 2027. <a href="https://www.air-journal.fr/en/2026-12-27-in-australia-vietjet-is-preparing-to-launch-a-domestic-airline-in-2027-in-competition-with-the-qantas-virgin-duopoly-5285347.html">VietJet Australia (Air Journal, 27/12)</a></li>
+</ul>
+<h3>Sources:</h3>
+<ul>
+<li><a href="https://www.air-journal.fr/2026-12-26-avec-deux-airbus-a319-de-plus-air-cote-divoire-veut-ameliorer-la-ponctualite-de-ses-vols-regionaux-en-afrique-5285245.html">Air Journal, 26/12/2026 (Air Côte d'Ivoire)</a></li>
+<li><a href="https://www.air-journal.fr/en/2026-12-27-air-algerie-9-2-million-passengers-in-2026-a-target-of-10-million-and-a-tender-for-56-aircraft-in-2027-5285338.html">Air Journal, 27/12/2026 (Air Algérie)</a></li>
+<li><a href="https://www.air-journal.fr/en/2026-12-26-strikes-in-portugal-175-easyjet-flights-already-cancelled-for-new-years-eve-ryanair-affected-from-27-december-5285244.html">Air Journal, 26/12/2026 (Portugal)</a></li>
+<li><a href="https://www.air-journal.fr/en/2026-12-27-in-australia-vietjet-is-preparing-to-launch-a-domestic-airline-in-2027-in-competition-with-the-qantas-virgin-duopoly-5285347.html">Air Journal, 27/12/2026 (VietJet Australia)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 27 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-27</link>
@@ -992,28 +1024,6 @@
 <h3>Autres actualités du secteur</h3>
 <ul><li>Norse Atlantic : selon la CAA britannique, la filiale d'exploitation norvégienne Norse Atlantic Airways AS entre en procédure d'insolvabilité ; tous les vols restent annulés et les ventes sont arrêtées. <a href="https://travelprnews.com/article/news-recap-27-november-2026-norse-cancellations-put-passenger-protection-into-focus">News recap 27 November 2026 (Travel PR News, 28/11)</a></li></ul>
 <p><strong>Sources :</strong> <a href="https://algerie-eco.com/2026/11/28/transavia-un-vol-toulouse-alger-fait-demi-tour-apres-un-signal-durgence/">Algérie Eco</a> · <a href="https://airpronews.com/2026/11/27/aergo-capital-sells-two-leased-boeing-737-800s-to-magellan-aviation">AirPro News</a> · <a href="https://travelprnews.com/article/news-recap-27-november-2026-norse-cancellations-put-passenger-protection-into-focus">Travel PR News</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 28 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-28</link>
-      <guid isPermaLink="false">veille-aero-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 06:42:03 +0000</pubDate>
-      <description><![CDATA[
-<h2>Veille aéronautique, 28 novembre 2026</h2>
-<h3>À retenir aujourd'hui</h3>
-<p>Journée très calme sur les sujets prioritaires. Seul fait vérifié : un 737-800 de Transavia France a été dérouté deux mercredis de suite de Lyon–Agadir vers Marrakech. Le nouveau nom de la holding Air France-KLM est toujours attendu le 3 décembre.</p>
-<h3>Transavia</h3>
-<ul><li>Le vol Lyon–Agadir TO3208, assuré par le 737-800 F-HUYM, s'est posé à Marrakech le mercredi 25 novembre avec environ 1 h 40 de retard. Le même avion avait subi le même déroutement le 18 novembre ; la cause n'a pas été communiquée. <a href="https://www.bladi.net/deux-mercredis-suite-avion-transavia-atterrit-marrakech-lieu-agadir,125228.html">Deux mercredis de suite, le même avion de Transavia atterrit à Marrakech (Bladi, 26/11)</a></li></ul>
-<h3>Air France / Air France-KLM</h3>
-<p>Rien de notable (l'annonce du nouveau nom de la holding reste prévue le 3 décembre).</p>
-<h3>Boeing 737 NG</h3>
-<p>Rien de notable (voir le déroutement du 737-800 de Transavia ci-dessus). Les consignes FAA publiées au Federal Register les 20 et 24 novembre n'ont pas pu être consultées ; elles ne sont pas reprises ici.</p>
-<h3>Airbus</h3>
-<p>Rien de notable.</p>
-<h3>Autres actualités du secteur</h3>
-<p>Rien de notable confirmé dans les dernières 48 h.</p>
-<p><strong>Sources :</strong> <a href="https://www.bladi.net/deux-mercredis-suite-avion-transavia-atterrit-marrakech-lieu-agadir,125228.html">Bladi</a></p>
 ]]></description>
     </item>
   </channel>
