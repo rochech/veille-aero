@@ -5,8 +5,40 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:41:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:43:09 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 29 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-29</link>
+      <guid isPermaLink="false">veille-aero-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:43:09 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 29 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Après les frappes américaines sur Cuba le 28 décembre, la FAA interdit l'espace aérien cubain aux opérateurs américains et l'EASA recommande de l'éviter jusqu'au 4 janvier. Selon un décompte non officiel, Airbus devait encore livrer 73 avions en six jours pour atteindre 870. Deux ans après le crash du 737-800 de Jeju Air, le rapport final glisse à 2027.</p>
+<h3>Transavia</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Air France / Air France-KLM</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Boeing 737 NG</h3>
+<ul><li>Jeju Air 7C2216 (737-800, Muan, 179 morts le 29/12/2024) : à la veille du 2e anniversaire, le bureau d'enquête coréen ARAIB vise désormais le premier semestre 2027 pour le rapport final, après avoir manqué l'échéance de juin 2026 ; les études sur les quatre dernières minutes non enregistrées sont attendues vers mars-avril 2027. <a href="https://aerocorner.com/news/jeju-air-7c2216-second-anniversary-final-report-delayed-2027/">Jeju Air 7C2216 : rapport final repoussé à 2027 (AeroCorner, 28/12)</a></li></ul>
+<h3>Airbus</h3>
+<ul><li>D'après un comptage non officiel (Air Data News, données Planespotters), Airbus aurait livré environ 797 avions au 25 décembre, dont 88 en décembre (63 A320neo, 10 A350) : il lui en manquait 73 pour atteindre l'objectif d'environ 870, soit un record mensuel de 161 livraisons. <a href="https://www.airliners.de/airbus-fehlen-inoffizieller-zaehlung-73-auslieferungen-jahresziel/92493">Airbus : 73 livraisons manquantes (airliners.de, 28/12)</a></li></ul>
+<h3>Autres actualités du secteur</h3>
+<ul>
+<li>Cuba : après les frappes américaines du 28 décembre, la FAA a fermé l'espace aérien cubain aux compagnies américaines et l'EASA (CZIB 2026-10) recommande de l'éviter à toutes altitudes jusqu'au 4 janvier ; American Airlines, Delta, Southwest et Air Europa ont annulé des vols, le groupe Lufthansa évite le survol. <a href="https://ulysse.com/news/cuba-mexique-jamaique-les-vacances-du-nouvel-an-se-compliquent-brutalement-apres-les-frappes-americaines-du-28-decembre">Cuba : vols perturbés (Ulysse, 29/12)</a></li>
+<li>États-Unis : un A220 de Delta (vol 2970 Minneapolis-Dallas) a dû suivre une alerte TCAS le 27 décembre au-dessus de Kansas City après la descente non autorisée d'un Cessna Citation, passé à environ 700 pieds ; la FAA enquête. <a href="https://terminair.com/story/256810-faa-investigates-close-call-between-delta-flight-and">Delta A220 : quasi-collision (Terminair, 28/12)</a></li>
+</ul>
+<h3>Sources:</h3>
+<ul>
+<li><a href="https://aerocorner.com/news/jeju-air-7c2216-second-anniversary-final-report-delayed-2027/">AeroCorner, 28/12/2026 (Jeju Air)</a></li>
+<li><a href="https://www.airliners.de/airbus-fehlen-inoffizieller-zaehlung-73-auslieferungen-jahresziel/92493">airliners.de, 28/12/2026 (livraisons Airbus)</a></li>
+<li><a href="https://ulysse.com/news/cuba-mexique-jamaique-les-vacances-du-nouvel-an-se-compliquent-brutalement-apres-les-frappes-americaines-du-28-decembre">Ulysse, 29/12/2026 (Cuba)</a></li>
+<li><a href="https://fr.qz.com/things-travelers-should-know-about-the-dec-28-faa-ban-on-flying">Quartz, 28/12/2026 (interdiction FAA)</a></li>
+<li><a href="https://terminair.com/story/256810-faa-investigates-close-call-between-delta-flight-and">Terminair, 28/12/2026 (Delta A220)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 28 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-28</link>
@@ -1001,29 +1033,6 @@
 <h3>Autres actualités du secteur</h3>
 <ul><li>Aéroports de Paris : la CGT et FO ont déposé un préavis de grève du personnel ADP (CDG et Orly) du 17 décembre 5 h au 20 décembre minuit. Ils réclament notamment une hausse de 20 % de l'indemnité de transport et une prime carburant de 1 000 €. L'impact sur les vols n'est pas encore connu ; compagnies et contrôleurs ne sont pas appelés à la grève. <a href="https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html">Aéroports de Paris : préavis de grève du 17 au 20 décembre (Air Journal, 29/11)</a></li></ul>
 <p><strong>Sources :</strong> <a href="https://www.air-journal.fr/2026-11-28-transavia-20-ans-de-base-a-eindhoven-le-premier-a321neo-attendu-a-lete-2027-5279377.html">Air Journal (Transavia)</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23926.pdf">Federal Register</a> · <a href="https://ctcnews.ca/2026/11/28/faa-boeing-737-fuel-leak-checks-december-2026/">CTC News</a> · <a href="https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html">Air Journal (ADP)</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 29 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-29</link>
-      <guid isPermaLink="false">veille-aero-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 06:42:15 +0000</pubDate>
-      <description><![CDATA[
-<h2>Veille aéronautique, 29 novembre 2026</h2>
-<h3>À retenir aujourd'hui</h3>
-<p>Week-end calme. Un 737-800 de Transavia France a fait demi-tour vers Toulouse vendredi soir après un code d'urgence 7700 sur un vol pour Alger. Côté NG, Aergo Capital cède deux 737-800 en location à Magellan Aviation.</p>
-<h3>Transavia</h3>
-<ul><li>Le vol TO7338 Toulouse–Alger (737-800) a émis un code 7700 quelques minutes après son décollage le 27 novembre et s'est reposé à Toulouse-Blagnac vers 19 h, après environ 40 minutes de vol. La cause n'est pas connue et Transavia ne s'était pas exprimée samedi ; l'immatriculation citée (F-HUYC) provient d'un compte de suivi de vols, pas d'une source officielle. <a href="https://algerie-eco.com/2026/11/28/transavia-un-vol-toulouse-alger-fait-demi-tour-apres-un-signal-durgence/">Transavia : un vol Toulouse-Alger fait demi-tour après un signal d'urgence (Algérie Eco, 28/11)</a></li></ul>
-<h3>Air France / Air France-KLM</h3>
-<p>Rien de notable (l'annonce du nouveau nom de la holding reste attendue le 3 décembre).</p>
-<h3>Boeing 737 NG</h3>
-<ul><li>Le loueur irlandais Aergo Capital a vendu à Magellan Aviation Group deux 737-800 (MSN 40259 et 34989) toujours loués à Aeronova et Trinity Airways ; prix non communiqué. Magellan dit renforcer son stock de pièces d'occasion (USM) et son parc de moteurs en location. <a href="https://airpronews.com/2026/11/27/aergo-capital-sells-two-leased-boeing-737-800s-to-magellan-aviation">Aergo Capital Sells Two Leased Boeing 737-800s To Magellan Aviation (AirPro News, 27/11)</a></li>
-<li>Voir aussi le demi-tour du 737-800 de Transavia ci-dessus.</li></ul>
-<h3>Airbus</h3>
-<p>Rien de notable.</p>
-<h3>Autres actualités du secteur</h3>
-<ul><li>Norse Atlantic : selon la CAA britannique, la filiale d'exploitation norvégienne Norse Atlantic Airways AS entre en procédure d'insolvabilité ; tous les vols restent annulés et les ventes sont arrêtées. <a href="https://travelprnews.com/article/news-recap-27-november-2026-norse-cancellations-put-passenger-protection-into-focus">News recap 27 November 2026 (Travel PR News, 28/11)</a></li></ul>
-<p><strong>Sources :</strong> <a href="https://algerie-eco.com/2026/11/28/transavia-un-vol-toulouse-alger-fait-demi-tour-apres-un-signal-durgence/">Algérie Eco</a> · <a href="https://airpronews.com/2026/11/27/aergo-capital-sells-two-leased-boeing-737-800s-to-magellan-aviation">AirPro News</a> · <a href="https://travelprnews.com/article/news-recap-27-november-2026-norse-cancellations-put-passenger-protection-into-focus">Travel PR News</a></p>
 ]]></description>
     </item>
   </channel>
