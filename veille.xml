@@ -5,8 +5,43 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:43:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:42:10 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 30 décembre 2026</title>
+      <link>https://rochech.github.io/veille-aero/#2026-12-30</link>
+      <guid isPermaLink="false">veille-aero-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:42:10 +0000</pubDate>
+      <description><![CDATA[
+<h2>Veille aéronautique, 30 décembre 2026</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Un 737-800 de Pobeda a vu son train principal gauche céder à l'atterrissage à Kaliningrad, sans blessés. Air France prolonge ses quatre derniers A318 jusqu'en août 2027. Airbus a bouclé la première tranche (600 M€) de son rachat d'actions.</p>
+<h3>Transavia</h3>
+<ul><li>Rien de notable depuis 48 h.</li></ul>
+<h3>Air France / Air France-KLM</h3>
+<ul><li>Air France repousse au 28 août 2027 le retrait de ses quatre derniers A318 (F-GUGM à F-GUGP, livrés en 2006), surtout affectés à des lignes européennes au départ de CDG ; elle reste le dernier exploitant commercial du type, alors que ses 60 A220 sont tous livrés. <a href="https://onemileatatime.com/news/air-france-airbus-a318/">Air France A318 prolongés en 2027 (One Mile at a Time, 29/12)</a></li></ul>
+<h3>Boeing 737 NG</h3>
+<ul>
+<li>Pobeda : le 29 décembre, le train principal gauche du 737-800 RA-73225 (vol DP587 Saint-Pétersbourg-Kaliningrad, appareil de 2018) s'est rompu à l'atterrissage à Khrabrovo ; aucun blessé parmi les quelque 190 occupants, aéroport fermé plus de 4 h, enquête pénale ouverte. <a href="https://aero.de/news-54509/Fahrwerkversagen-Boeing-737-800-blockiert-Landebahn.html">Pobeda 737-800 : train effondré (aero.de, 30/12)</a></li>
+<li>American Airlines : un 737-800 de 17 ans (N813NN) est immobilisé à Santa Clara (Cuba) depuis le 25 décembre pour une panne technique ; les frappes américaines sur l'île compliquent sa récupération. <a href="https://onemileatatime.com/news/american-airlines-boeing-737-stranded-cuba/">AA 737-800 bloqué à Cuba (One Mile at a Time, 29/12)</a></li>
+<li>LOT a retiré le 27 décembre son dernier 737-800 (SP-LWA), après un ultime aller-retour Varsovie-Copenhague ; la compagnie en a exploité sept et poursuit avec le 737 MAX 8. <a href="https://avioradar.net/en/lot-polish-airlines-bids-farewell-to-its-last-boeing-737-800/">LOT dit adieu au 737-800 (AvioRadar, 28/12)</a></li>
+</ul>
+<h3>Airbus</h3>
+<ul><li>Airbus a achevé la première tranche (9 novembre-23 décembre) de son programme de rachat d'actions pluriannuel de 5 Md€ : environ 3 millions de titres acquis pour 600 M€, qui seront annulés. Le bilan des livraisons 2026 (objectif environ 870) reste attendu. <a href="https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-concludes-first-tranche-of-multi-year-share-buyback-programme">Rachat d'actions, 1re tranche (Airbus, 29/12)</a></li></ul>
+<h3>Autres actualités du secteur</h3>
+<ul><li>Cuba : American Airlines et d'autres compagnies maintiennent la suspension de leurs vols vers l'île, American ne prévoyant pas de reprise avant le 2 janvier. <a href="https://terminair.com/brief/2026-12-29">Brèves aviation du 29/12 (Terminair)</a></li></ul>
+<h3>Sources:</h3>
+<ul>
+<li><a href="https://aero.de/news-54509/Fahrwerkversagen-Boeing-737-800-blockiert-Landebahn.html">aero.de, 30/12/2026 (Pobeda)</a></li>
+<li><a href="https://aeroonline.net/pobeda-boeing-737-suffers-landing-gear-collapse">Aero Online, 29/12/2026 (Pobeda)</a></li>
+<li><a href="https://onemileatatime.com/news/american-airlines-boeing-737-stranded-cuba/">One Mile at a Time, 29/12/2026 (AA à Cuba)</a></li>
+<li><a href="https://avioradar.net/en/lot-polish-airlines-bids-farewell-to-its-last-boeing-737-800/">AvioRadar, 28/12/2026 (LOT)</a></li>
+<li><a href="https://onemileatatime.com/news/air-france-airbus-a318/">One Mile at a Time, 29/12/2026 (A318 Air France)</a></li>
+<li><a href="https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-concludes-first-tranche-of-multi-year-share-buyback-programme">Airbus, 29/12/2026 (rachat d'actions)</a></li>
+<li><a href="https://terminair.com/brief/2026-12-29">Terminair, 29/12/2026 (brèves)</a></li>
+</ul>
+]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 29 décembre 2026</title>
       <link>https://rochech.github.io/veille-aero/#2026-12-29</link>
@@ -1011,28 +1046,6 @@
 <h3>Autres actualités du secteur</h3>
 <p>Rien de notable.</p>
 <p><strong>Sources :</strong> <a href="https://www.journal-aviation.com/actualites-transport-aerien/compagnies-aeriennes/transavia-pays-bas-lance-un-plan-de-transformation-20261130.html">Journal de l'Aviation</a> · <a href="https://nltimes.nl/2026/11/30/dutch-airline-transavia-cut-50-jobs-eu200-million-cost-saving-plan">NL Times</a> · <a href="https://avitrader.com/2026/11/30/eirtrade-launches-14-aircraft-acquisition-drive-with-first-737-800">AviTrader</a> · <a href="https://airlinegeeks.com/2026/11/30/american-aircraft-bump-wings-at-reagan-national/">AirlineGeeks</a></p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 30 novembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-11-30</link>
-      <guid isPermaLink="false">veille-aero-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 06:43:52 +0000</pubDate>
-      <description><![CDATA[
-<h2>Veille aéronautique, 30 novembre 2026</h2>
-<h3>À retenir aujourd'hui</h3>
-<p>Transavia annonce l'arrivée de son premier A321neo à Eindhoven à l'été 2027, après six mois de fermeture de l'aéroport pour travaux. Sur 737 NG, une consigne FAA sur des fuites de carburant près de la tuyère moteur entre en vigueur le 1er décembre.</p>
-<h3>Transavia</h3>
-<ul><li>Transavia (Pays-Bas) fête ses 20 ans de base à Eindhoven, normalement 9 avions. Pendant la fermeture de l'aéroport pour la réfection de la piste (1er février au 18 juillet 2027), elle installe 4 avions à Weeze et 2 à Maastricht. Le premier Airbus basé à Eindhoven, un A321neo, est prévu à la réouverture ; la compagnie en compte déjà 21. <a href="https://www.air-journal.fr/2026-11-28-transavia-20-ans-de-base-a-eindhoven-le-premier-a321neo-attendu-a-lete-2027-5279377.html">Transavia : 20 ans de base à Eindhoven, le premier A321neo attendu à l'été 2027 (Air Journal, 28/11)</a></li></ul>
-<h3>Air France / Air France-KLM</h3>
-<p>Rien de notable (le nouveau nom de la holding est toujours attendu le 3 décembre).</p>
-<h3>Boeing 737 NG</h3>
-<ul><li>La consigne de navigabilité FAA AD 2026-24-05 entre en vigueur le 1er décembre. Elle concerne les 737-700, -700C, -800 et -900ER et remplace l'AD 2026-21-08 d'octobre. Elle impose d'inspecter le joint de la trappe d'accès de la vanne coupe-feu carburant et de faire un test de fuite, car une fuite vers la tuyère pourrait provoquer un feu au sol. Environ 1 030 avions américains sont concernés, pour 2 heures de travail par avion ; ce n'est pas une immobilisation. <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23926.pdf">AD 2026-24-05, Federal Register (24/11)</a> · <a href="https://ctcnews.ca/2026/11/28/faa-boeing-737-fuel-leak-checks-december-2026/">FAA Orders Boeing 737 Fuel Leak Checks Before December (CTC News, 28/11)</a></li></ul>
-<h3>Airbus</h3>
-<p>Rien de notable.</p>
-<h3>Autres actualités du secteur</h3>
-<ul><li>Aéroports de Paris : la CGT et FO ont déposé un préavis de grève du personnel ADP (CDG et Orly) du 17 décembre 5 h au 20 décembre minuit. Ils réclament notamment une hausse de 20 % de l'indemnité de transport et une prime carburant de 1 000 €. L'impact sur les vols n'est pas encore connu ; compagnies et contrôleurs ne sont pas appelés à la grève. <a href="https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html">Aéroports de Paris : préavis de grève du 17 au 20 décembre (Air Journal, 29/11)</a></li></ul>
-<p><strong>Sources :</strong> <a href="https://www.air-journal.fr/2026-11-28-transavia-20-ans-de-base-a-eindhoven-le-premier-a321neo-attendu-a-lete-2027-5279377.html">Air Journal (Transavia)</a> · <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-24/pdf/2026-23926.pdf">Federal Register</a> · <a href="https://ctcnews.ca/2026/11/28/faa-boeing-737-fuel-leak-checks-december-2026/">CTC News</a> · <a href="https://www.air-journal.fr/2026-11-29-aeroports-de-paris-cgt-et-fo-deposent-un-preavis-de-greve-du-17-au-20-decembre-avant-noel-5279404.html">Air Journal (ADP)</a></p>
 ]]></description>
     </item>
   </channel>
