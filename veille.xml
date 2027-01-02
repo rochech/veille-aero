@@ -5,8 +5,40 @@
     <link>https://rochech.github.io/veille-aero/</link>
     <description>Veille quotidienne : Transavia, Air France, Boeing 737 NG, Airbus et secteur aéronautique.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:42:25 +0000</lastBuildDate>
     <atom:link href="https://rochech.github.io/veille-aero/veille.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Veille aéronautique, 2 janvier 2027</title>
+      <link>https://rochech.github.io/veille-aero/#2027-01-02</link>
+      <guid isPermaLink="false">veille-aero-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:42:25 +0000</pubDate>
+      <description><![CDATA[<h2>Veille aéronautique, 2 janvier 2027</h2>
+<h3>À retenir aujourd'hui</h3>
+<p>Un décompte provisoire situe les livraisons Airbus 2026 autour de 833 avions, sous l'objectif d'environ 870. Un A320 de JetBlue a atterri train avant effondré à Fort Lauderdale. La tempête Éric a provoqué quelques annulations Air France à Roissy le 1er janvier.</p>
+<h3>Transavia</h3>
+<p>Rien de notable depuis 48 h.</p>
+<h3>Air France / Air France-KLM (Aravel)</h3>
+<ul>
+<li>Tempête Éric : Roissy et Orly sont restés ouverts le 1er janvier, mais le vent de travers a entraîné des retards et plusieurs annulations Air France sur des navettes domestiques (Brest, Bâle-Mulhouse, Nantes), sans bilan chiffré global. <a href="https://sortiraparis.com/actualites/a-paris/articles/362786-tempete-eric-vols-annules-et-retards-a-roissy-et-orly-ce-vendredi-1er-janvier">Tempête Éric à Roissy et Orly (Sortir à Paris, 01/01)</a></li>
+</ul>
+<h3>Boeing 737 NG</h3>
+<p>Rien de notable depuis 48 h.</p>
+<h3>Airbus</h3>
+<ul>
+<li>Air Data News estime qu'Airbus a livré environ 833 avions commerciaux en 2026 (709 sur onze mois plus ~124 en décembre, d'après Planespotters), soit +5 % sur 2025 mais sous la cible d'environ 870 ; c'est moins que les « plus de 850 » avancés par Bloomberg. Le chiffre officiel est attendu dans les prochains jours. <a href="https://www.airdatanews.com/airbus-delivered-at-least-830-commercial-aircraft-in-2026-preliminary-tally-suggests/">Airbus : au moins 830 livraisons en 2026 (Air Data News, 01/01)</a></li>
+<li>Le 1er janvier, le train avant d'un A320 de JetBlue arrivant de Carthagène s'est effondré à l'atterrissage à Fort Lauderdale après un problème hydraulique ; évacuation, quelques blessés légers selon la compagnie (les bilans divergent), aéroport fermé temporairement, enquête NTSB et FAA. <a href="https://terminair.com/story/282518-jetblue-nose-gear-collapses-on-landing-at-fort">JetBlue : train avant effondré à FLL (Terminair, 01/01)</a></li>
+<li>AerCap et Air Europa créent une coentreprise 50/50 pour financer jusqu'à 17 A350-900, avec option sur deux appareils supplémentaires livrables en 2028 (sous réserve d'approbations). <a href="https://terminair.com/story/275906-aercap-and-air-europa-sign-a350-financing-joint">AerCap et Air Europa : JV A350 (Terminair, 31/12)</a></li>
+</ul>
+<h3>Autres actualités du secteur</h3>
+<p>Rien de notable.</p>
+<h3>Sources</h3>
+<ul>
+<li><a href="https://sortiraparis.com/actualites/a-paris/articles/362786-tempete-eric-vols-annules-et-retards-a-roissy-et-orly-ce-vendredi-1er-janvier">Sortir à Paris, 01/01/2027 (tempête Éric)</a></li>
+<li><a href="https://www.airdatanews.com/airbus-delivered-at-least-830-commercial-aircraft-in-2026-preliminary-tally-suggests/">Air Data News, 01/01/2027 (livraisons Airbus)</a></li>
+<li><a href="https://terminair.com/story/282518-jetblue-nose-gear-collapses-on-landing-at-fort">Terminair, 01/01/2027 (JetBlue)</a></li>
+<li><a href="https://terminair.com/story/275906-aercap-and-air-europa-sign-a350-financing-joint">Terminair, 31/12/2026 (AerCap / Air Europa)</a></li>
+</ul>]]></description>
+    </item>
     <item>
       <title>Veille aéronautique, 1er janvier 2027</title>
       <link>https://rochech.github.io/veille-aero/#2027-01-01</link>
@@ -1046,29 +1078,6 @@
 <ul><li>Singapore Airlines engage jusqu'à 87 milliards de roupies pour maintenir ses 25,1 % dans Air India, dans le cadre d'une augmentation de capital avec Tata Sons. <a href="https://airpronews.com/2026/12/03/singapore-airlines-approves-up-to-inr-87-billion-for-air-india">Singapore Airlines Approves Up To INR 87 Billion For Air India (AirPro News, 03/12)</a></li>
 <li>Delta ouvrira un Seattle–Singapour quotidien en A350-900 au 4e trimestre 2027, sous réserve d'approbation ; Jetstar quittera Singapour mi-2027. <a href="https://nonrevtravelnews.com/2026/12/03/route-roundup-delta-picks-seattle-singapore-iberia-adds-malta-and-kefalonia-jetstar-exits-singapore/">Route Roundup (NonRev Travel News, 03/12)</a></li></ul>
 <p>Sources : AeroCorner · Paliparan · The Aviation Hub · AirPro News · NonRev Travel News</p>
-]]></description>
-    </item>
-    <item>
-      <title>Veille aéronautique, 3 décembre 2026</title>
-      <link>https://rochech.github.io/veille-aero/#2026-12-03</link>
-      <guid isPermaLink="false">veille-aero-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 06:43:31 +0000</pubDate>
-      <description><![CDATA[
-<h2>Veille aéronautique, 3 décembre 2026</h2>
-<h3>À retenir aujourd'hui</h3>
-<p>Air France-KLM présente cet après-midi le nouveau nom de sa holding. Airbus aurait livré entre 82 et 88 avions en novembre et doit en livrer un record de 160 en décembre pour tenir son objectif de 870. KLM sortira l'A321neo d'Europe dès l'été 2027.</p>
-<h3>Transavia</h3>
-<p>Rien de notable.</p>
-<h3>Air France / Air France-KLM</h3>
-<ul><li>Le groupe a convié la presse ce jeudi 3 décembre pour « une nouvelle ère » : selon La Tribune, il y dévoilera le nouveau nom de la holding, lié à la montée prévue à 60,5 % dans SAS (closing visé au 1er trimestre 2027). Air France, KLM et Transavia gardent leurs marques. <a href="https://airwork.nl/nieuws/2026/air-france-klm-nieuwe-naam-holding-3-december-klm-blijft-klm-sas">Air France-KLM onthult op 3 december nieuwe naam (Airwork, 25/11)</a></li>
-<li>KLM étend l'usage de l'A321neo : à partir de fin mars 2027, le type sera exploité pour la première fois hors d'Europe. <a href="https://luchtvaartnieuws.nl/airlines/2026/12/02/klm-gaat-vanaf-komend-zomerseizoen-met-airbus-a321neo-buiten-europa-vliegen">KLM vliegt komende zomer ook buiten Europa met de A321neo (Luchtvaartnieuws, 02/12)</a></li></ul>
-<h3>Boeing 737 NG</h3>
-<ul><li>Boliviana de Aviación prend en ACMI deux 737-800 de la croatienne ETF Airways de décembre à février pour la haute saison, sur fond de flotte en partie immobilisée ; le premier (9A-ICF) est arrivé le 28 novembre à Santa Cruz, le second est attendu début décembre. <a href="https://www.ch-aviation.com/news/174541-boliviana-de-aviacion-wet-leases-two-b737-800s">Boliviana de Aviación wet leases two B737-800s (ch-aviation, 01/12)</a></li></ul>
-<h3>Airbus</h3>
-<ul><li>Selon des données provisoires d'IBA, Airbus a livré 82 avions en novembre (88 selon Bloomberg) ; il lui faudrait un record de 160 livraisons en décembre (le maximum mensuel est 138, en décembre 2019) pour atteindre 870 en 2026. Chiffres officiels attendus lundi ; Boeing aurait livré 43 avions en novembre. <a href="https://whbl.com/2026/12/02/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets/">Airbus, Boeing need busy December to hit 2026 jet delivery targets (Reuters via WHBL, 02/12)</a></li></ul>
-<h3>Autres actualités du secteur</h3>
-<ul><li>La start-up néerlandaise Elysian lève 12 M€ (dont le fonds de défense SecFund) pour la propulsion électrique de son E9X de 90 places, visé pour 2033 ; une série A est prévue en 2027. <a href="https://www.ainonline.com/aviation-news/futureflight/2026-12-02/dutch-defense-fund-backs-elysians-electric-airliner">Dutch Defense Fund Invests in Elysian Aircraft's Electric Airliner (AIN, 02/12)</a></li></ul>
-<p><strong>Sources :</strong> <a href="https://airwork.nl/nieuws/2026/air-france-klm-nieuwe-naam-holding-3-december-klm-blijft-klm-sas">Airwork</a> · <a href="https://luchtvaartnieuws.nl/airlines/2026/12/02/klm-gaat-vanaf-komend-zomerseizoen-met-airbus-a321neo-buiten-europa-vliegen">Luchtvaartnieuws</a> · <a href="https://www.ch-aviation.com/news/174541-boliviana-de-aviacion-wet-leases-two-b737-800s">ch-aviation</a> · <a href="https://whbl.com/2026/12/02/airbus-boeing-need-busy-december-to-hit-2026-jet-delivery-targets/">Reuters (WHBL)</a> · <a href="https://www.ainonline.com/aviation-news/futureflight/2026-12-02/dutch-defense-fund-backs-elysians-electric-airliner">AIN</a></p>
 ]]></description>
     </item>
   </channel>
